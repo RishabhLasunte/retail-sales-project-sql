@@ -1,60 +1,94 @@
-#🛒 Retail Sales Analysis — SQL Project
-#📌 Overview
+# 🛒 Retail Sales Analysis — SQL Project (PostgreSQL)
 
-This project analyzes a retail sales dataset using PostgreSQL to answer real business questions. It demonstrates data cleaning, exploratory analysis, and advanced SQL querying to extract meaningful insights from transactional data.
+## 📌 Project Overview
+This project performs end-to-end SQL analysis on a retail sales dataset using PostgreSQL.  
+The objective is to clean raw transactional data and extract meaningful business insights using structured SQL queries.
 
-#📊 Objectives
+This project simulates real-world retail analytics used in data analyst roles.
 
-Clean and validate raw sales data
+---
 
-Analyze customer and category behavior
+## 📊 Objectives
+- Clean and validate raw sales data
+- Analyze customer purchasing behavior
+- Evaluate category performance
+- Identify top customers
+- Discover peak sales periods
+- Analyze transactions by time-of-day
 
-Identify top customers and peak sales periods
+---
 
-Evaluate transaction patterns by time of day
+## 🧹 Data Cleaning
+- Checked NULL values across all columns
+- Removed incomplete records
+- Ensured consistent dataset structure
+- Validated transaction integrity
 
-#🧹 Data Cleaning
+Reliable data = reliable insights.
 
-Checked and removed NULL records
+---
 
-Validated transaction integrity
+## 🔍 Business Analysis Performed
+- Sales on specific dates
+- High-quantity clothing purchases
+- Total sales by category
+- Average customer age by category
+- High-value transactions
+- Gender-based category analysis
+- Best selling month per year
+- Top 5 highest spending customers
+- Unique customers per category
+- Sales by morning/afternoon/evening shift
 
-Ensured consistent dataset structure
+---
 
-#🔍 Key Business Analysis
+## 🧠 SQL Concepts Used
+- Filtering with WHERE
+- GROUP BY aggregations
+- Date extraction functions
+- CASE statements
+- CTE (Common Table Expressions)
+- Window functions (RANK)
+- Subqueries
+- DISTINCT analysis
 
-Total sales by category
+---
 
-Top 5 customers by spending
+## 📈 Key Insights
+- Revenue is concentrated among top customers
+- Certain categories outperform others
+- Sales peak in specific months
+- Customer behavior varies by time-of-day
+- Demographics influence buying patterns
 
-Best selling month per year
+---
 
-Gender-wise category transactions
+## 🛠 Tools & Technologies
+- PostgreSQL
+- SQL
+- Relational database analysis
 
-High-value transactions
+---
 
-Unique customers per category
+## 🚀 How to Run
+1. Create PostgreSQL database
+2. Run table creation script
+3. Import dataset
+4. Execute SQL queries
 
-Sales by time-of-day shift
+All scripts are included in this repository.
 
-#🧠 SQL Concepts Used
+---
 
-CTEs • Window Functions • Aggregations • Date Functions • CASE • GROUP BY • Ranking • Subqueries
+## 🎯 Skills Demonstrated
+✔ Data cleaning in SQL  
+✔ Business-focused querying  
+✔ Analytical thinking  
+✔ Customer segmentation  
+✔ Performance analysis  
+✔ Advanced SQL logic  
 
-# 📈 Insights
+---
 
-Revenue is concentrated among top customers
-
-Certain categories outperform others
-
-Sales peak in specific months
-
-Purchase behavior varies by time shift
-
-#🛠 Tools
-
-PostgreSQL | SQL
-
-#🎯 Purpose
-
-Portfolio project demonstrating practical SQL skills for data analyst roles.
+## 📎 Purpose
+This is a portfolio project showcasing practical SQL skills relevant to data analyst roles.
